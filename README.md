@@ -131,4 +131,4 @@ douyin-study/
 
 ## 许可证
 
-MIT © 2026 侯建良 (Alex Hou)
+MIT © 2026 Alex Hou
