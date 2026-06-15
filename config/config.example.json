@@ -1,0 +1,7 @@
+{
+  "_comment": "将此文件复制到你的 Obsidian vault 根目录的 .douyin-study/config.json",
+  "vault_path": "/你的/Obsidian/Vault/路径",
+  "notes_folder": "Resources-资源/douyin",
+  "indexes_folder": "Resources-资源/indexes",
+  "template_path": "templates/video-learning-template.md"
+}
